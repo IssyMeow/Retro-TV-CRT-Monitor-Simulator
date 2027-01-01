@@ -149,7 +149,7 @@ input[type="range"] { accent-color: var(--phosphor); width: 100%; }
     </section>
     <aside class="panel">
       <h2>ABSCHNITTE</h2>
-      <p class="hint">Eine Zeile ist eine Meldung.<br>Eine Leerzeile hält kurz an.<br>Mit LINKS | RECHTS wird eine Punktlinie, die ins 4:3-Glas passt.<br>Länger als 76 Zeichen wird umbrochen.</p>
+      <p class="hint">Eine Zeile ist eine Meldung.<br>Eine Leerzeile hält kurz an.<br>Mit LINKS | RECHTS wird eine Punktlinie,<br>die ins 4:3-Glas passt.<br>Länger als 76 Zeichen wird umbrochen.</p>
       <p class="note" id="count"></p>
       <div id="sections"></div>
       <div class="row" role="radiogroup" aria-label="Bildausgabe">
@@ -170,9 +170,8 @@ input[type="range"] { accent-color: var(--phosphor); width: 100%; }
 const TERM_COLS = 80, TERM_ROWS = 30, TEXT_COLS = 76, FILM_MS = 26, KEY = "phosphor.sections.v2";
 const SPEEDS = [{ id: "slow", label: "Langsam", ms: 52 }, { id: "film", label: "Film", ms: 26 }, { id: "fast", label: "Schnell", ms: 8 }];
 const DEFAULTS = [
-  { id: "boot", title: "BOOT", image: "", body: "PHOSPHOR P1  //  RÖHRE 4:3\nBAU 1987.11.04    KANAL 07\n\nNETZ | STABIL\nTAKT 4.194 MHZ | VERRIEGELT\nBILD | 80x30  4:3\nPHOSPHOR | GRÜN\nSPEICHER | 64K OK" },
-  { id: "hull", title: "HÜLLE", image: "", body: "AUSSENHÜLLE | DICHT\nSEKTOR 4 | TOLERANZ\nANTENNE SÜD | SCHWACH\nFREMDCODE | KEINE" },
-  { id: "msg", title: "KANAL 3", image: "", body: "EINGEHENDE MELDUNG\n\nAN    STATION RHEIN\nVON   DEEP WATCH\nZEIT  03:17:42 Z\n\nDIE NACHTSCHICHT ÜBERNIMMT.\nDER KANAL BLEIBT OFFEN." }
+  { id: "missy", title: "MISSY MEOW", image: "", body: "UNIT SECTOR ZONE | GERMANY\nUNIT CORE | FEMALE\nUNIT STATUS | LOCKED\nUNIT AGE | 40+" },
+  { id: "state", title: "MEOW STATE", image: "", body: "UNIT TEA | ACTIVE\nUNIT TEMP | OK\nWEATHER STATUS | NIGHT\nCLOCK STATE | 19:08:03" }
 ];
 function wrapLine(line) {
   if (line.length <= TEXT_COLS) return [line];
