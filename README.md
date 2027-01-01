@@ -5,7 +5,7 @@ v1.0.0
 A MeowTunes Records Tool  
 By IssyMeow
 
-![RETRO TV CRT MONITOR SIMULATOR](screenshot.png)
+![RETRO TV CRT MONITOR SIMULATOR](https://raw.githubusercontent.com/IssyMeow/retro-tv-crt-monitor-simulator/main/screenshot.jpg)
 
 Grünes 4:3-Röhren-Terminal. Abschnitte tippen von oben nach unten, oben weg wenn das Glas voll ist. Optional ein Bild pro Abschnitt, schwarz-weiß und passend im Glas.
 
